@@ -1,9 +1,9 @@
 # Problem 4 - AI Voice Agent Safety & Invariant Verification
 
-- **Candidate Name:** [FILL IN]
-- **Institution & Roll Identifier:** [FILL IN]
-- **GitHub Repository Link:** [FILL IN]
-- **Target Commit Hash:** [FILL IN]
+- **Candidate Name:** Trishaa Shree KR
+- **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE1817
+- **GitHub Repository Link:** https://github.com/Trishaashree/Yubi-Problem-4-AI-Voice-Agent-Safety-Invariant-Verification
+- **Target Commit Hash:** [PENDING_SHA]
 
 ## 1. Problem Definition
 
