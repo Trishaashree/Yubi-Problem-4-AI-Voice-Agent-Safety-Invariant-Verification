@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=65.5.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-invariant"
+version = "1.0.0"
+description = "AI Voice Agent Safety & Two-Tier Invariant Verification Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic==2.10.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.5",
+]
+
+[project.scripts]
+voice-invariant = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
