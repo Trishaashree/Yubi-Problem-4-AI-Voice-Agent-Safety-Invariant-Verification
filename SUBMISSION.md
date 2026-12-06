@@ -3,7 +3,7 @@
 - **Candidate Name:** Trishaa Shree KR
 - **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE1817
 - **GitHub Repository Link:** https://github.com/Trishaashree/Yubi-Problem-4-AI-Voice-Agent-Safety-Invariant-Verification
-- **Target Commit Hash:** 52df53a7fcce7b11038ce546a835f87d0fa79925
+- **Target Commit Hash:** 566100216e2ed6985011b88927c7b8a1963942cf
 
 ## 1. Problem Definition
 
